@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.local
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Model Weights (auto-downloaded from official Ultralytics releases)
+*.pt
+yolov8n_openvino_model/
+
+# Runtime Data & Temporary Media
+backend/data/*.db
+backend/data/*.db-shm
+backend/data/*.db-wal
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+backend/reports/*
+!backend/reports/.gitkeep
+backend/data/.gitkeep
+.pytest_cache/
+*.log

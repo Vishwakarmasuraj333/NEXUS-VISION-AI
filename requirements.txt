@@ -1,0 +1,32 @@
+# NEXUS VISION AI v3.0 — Enterprise Python Dependencies
+# Core AI / Computer Vision
+msvc-runtime>=14.40.0; sys_platform == "win32"
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+pillow>=10.4.0
+imageio-ffmpeg>=0.5.1
+
+# API Framework & Realtime
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+websockets>=13.0
+
+# Database & Migrations (PostgreSQL + SQLite dev fallback)
+sqlalchemy>=2.0.36
+alembic>=1.14.0
+psycopg[binary]>=3.2.3
+
+# Security & Auth
+argon2-cffi>=23.1.0
+
+# Reporting & Monitoring
+reportlab>=4.2.5
+psutil>=6.1.0
+
+# Testing
+pytest>=8.3.0
+httpx>=0.28.0
